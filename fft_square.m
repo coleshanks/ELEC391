@@ -16,11 +16,20 @@ X_mags = abs(fft(x));
 bin_vals = [0 : N-1];
 fax_Hz = bin_vals*fs/N;
 N_2 = ceil(N/2);
-plot(fax_Hz(1:N_2), 20*log10(X_mags(1:N_2)/X_mags(1)))
 
+subplot(2,1,1);
+plot(t,x)
+xlabel('Time (S)')
+ylabel('Amplitude');
+title('Rectangular Pulse');
+xlim([-0.001 0.001])
+ylim([0 1.5])
+
+subplot(2,1,2);
+plot(fax_Hz(1:N_2), 20*log10(X_mags(1:N_2)/X_mags(1)))
 xlabel('Frequency (Hz)')
 ylabel('Power Spectral Density(dB)');
-title('Square Pulse @ 1,400 pulses/sec');
+title('Rectangular Pulse @ 1.4k pulses/sec');
 xlim([0 600000])
 ylim([-60 10])
 hold on;
