@@ -1,0 +1,7 @@
+module a_law_compressor(in, out);
+	
+	input real [23:0] in;
+	output real out;
+
+
+endmodule
