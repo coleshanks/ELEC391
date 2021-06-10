@@ -1,0 +1,73 @@
+/*
+WARNING: Do NOT edit the input and output ports in this file in a text
+editor if you plan to continue editing the block that represents it in
+the Block Editor! File corruption is VERY likely to occur.
+*/
+/*
+Copyright (C) 2019  Intel Corporation. All rights reserved.
+Your use of Intel Corporation's design tools, logic functions 
+and other software and tools, and any partner logic 
+functions, and any output files from any of the foregoing 
+(including device programming or simulation files), and any 
+associated documentation or information are expressly subject 
+to the terms and conditions of the Intel Program License 
+Subscription Agreement, the Intel Quartus Prime License Agreement,
+the Intel FPGA IP License Agreement, or other applicable license
+agreement, including, without limitation, that your use is for
+the sole purpose of programming logic devices manufactured by
+Intel and sold by Intel or its authorized distributors.  Please
+refer to the applicable agreement for further details, at
+https://fpgasoftware.intel.com/eula.
+*/
+(header "symbol" (version "1.2"))
+(symbol
+	(rect 0 0 184 136)
+	(text "decoder" (rect 63 0 117 16)(font "Arial" (font_size 10)))
+	(text "inst" (rect 8 120 25 132)(font "Arial" ))
+	(port
+		(pt 0 40)
+		(input)
+		(text "data[71..0]" (rect 0 0 60 14)(font "Arial" (font_size 8)))
+		(text "data[71..0]" (rect 20 32 80 47)(font "Arial" (font_size 8)))
+		(line (pt 0 40)(pt 16 40)(line_width 3))
+	)
+	(port
+		(pt 184 40)
+		(output)
+		(text "q[63..0]" (rect 0 0 42 14)(font "Arial" (font_size 8)))
+		(text "q[63..0]" (rect 121 32 163 47)(font "Arial" (font_size 8)))
+		(line (pt 184 40)(pt 168 40)(line_width 3))
+	)
+	(port
+		(pt 184 56)
+		(output)
+		(text "err_detected" (rect 0 0 73 14)(font "Arial" (font_size 8)))
+		(text "err_detected" (rect 93 48 163 63)(font "Arial" (font_size 8)))
+		(line (pt 184 56)(pt 168 56))
+	)
+	(port
+		(pt 184 72)
+		(output)
+		(text "err_corrected" (rect 0 0 79 14)(font "Arial" (font_size 8)))
+		(text "err_corrected" (rect 89 64 163 79)(font "Arial" (font_size 8)))
+		(line (pt 184 72)(pt 168 72))
+	)
+	(port
+		(pt 184 88)
+		(output)
+		(text "err_fatal" (rect 0 0 48 14)(font "Arial" (font_size 8)))
+		(text "err_fatal" (rect 119 80 163 95)(font "Arial" (font_size 8)))
+		(line (pt 184 88)(pt 168 88))
+	)
+	(drawing
+		(text "Module: Decoder" (rect 47 123 186 260)(font "Arial" ))
+		(line (pt 0 0)(pt 186 0))
+		(line (pt 186 0)(pt 186 138))
+		(line (pt 0 138)(pt 186 138))
+		(line (pt 0 0)(pt 0 138))
+		(line (pt 16 24)(pt 170 24))
+		(line (pt 170 24)(pt 170 114))
+		(line (pt 16 114)(pt 170 114))
+		(line (pt 16 24)(pt 16 114))
+	)
+)
