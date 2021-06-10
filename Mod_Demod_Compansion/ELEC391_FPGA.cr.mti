@@ -1,0 +1,33 @@
+C:/Users/reube/Desktop/Mod_Demod_Compansion/a_law.v {1 {vlog -work work -stats=none C:/Users/reube/Desktop/Mod_Demod_Compansion/a_law.v
+Model Technology ModelSim - Intel FPGA Edition vlog 10.5b Compiler 2016.10 Oct  5 2016
+-- Compiling module a_law_compression
+-- Compiling module a_law_decompression
+
+Top level modules:
+	a_law_compression
+	a_law_decompression
+
+} {} {}} C:/Users/reube/Desktop/Mod_Demod_Compansion/BPSK.v {1 {vlog -work work -stats=none C:/Users/reube/Desktop/Mod_Demod_Compansion/BPSK.v
+Model Technology ModelSim - Intel FPGA Edition vlog 10.5b Compiler 2016.10 Oct  5 2016
+-- Compiling module BPSK_Modulator
+-- Compiling module BPSK_Demodulator
+
+Top level modules:
+	BPSK_Modulator
+	BPSK_Demodulator
+
+} {} {}} C:/Users/reube/Desktop/Mod_Demod_Compansion/ELEC391_FPGA_top.v {1 {vlog -work work -stats=none C:/Users/reube/Desktop/Mod_Demod_Compansion/ELEC391_FPGA_top.v
+Model Technology ModelSim - Intel FPGA Edition vlog 10.5b Compiler 2016.10 Oct  5 2016
+-- Compiling module ELEC391_FPGA_top
+
+Top level modules:
+	ELEC391_FPGA_top
+
+} {} {}} C:/Users/reube/Desktop/Mod_Demod_Compansion/BPSK_tb.v {1 {vlog -work work -stats=none C:/Users/reube/Desktop/Mod_Demod_Compansion/BPSK_tb.v
+Model Technology ModelSim - Intel FPGA Edition vlog 10.5b Compiler 2016.10 Oct  5 2016
+-- Compiling module BPSK_tb
+
+Top level modules:
+	BPSK_tb
+
+} {} {}}
