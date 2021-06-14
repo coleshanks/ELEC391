@@ -1,0 +1,86 @@
+-- Copyright (C) 2019  Intel Corporation. All rights reserved.
+-- Your use of Intel Corporation's design tools, logic functions 
+-- and other software and tools, and any partner logic 
+-- functions, and any output files from any of the foregoing 
+-- (including device programming or simulation files), and any 
+-- associated documentation or information are expressly subject 
+-- to the terms and conditions of the Intel Program License 
+-- Subscription Agreement, the Intel Quartus Prime License Agreement,
+-- the Intel FPGA IP License Agreement, or other applicable license
+-- agreement, including, without limitation, that your use is for
+-- the sole purpose of programming logic devices manufactured by
+-- Intel and sold by Intel or its authorized distributors.  Please
+-- refer to the applicable agreement for further details, at
+-- https://fpgasoftware.intel.com/eula.
+
+-- Quartus Prime generated Memory Initialization File (.mif)
+
+WIDTH=32;
+DEPTH=64;
+
+ADDRESS_RADIX=UNS;
+DATA_RADIX=HEX;
+
+CONTENT BEGIN
+	0   :   0000679F;
+	1   :   000097EB;
+	2   :   0000DBD0;
+	3   :   000139E5;
+	4   :   0001BA63;
+	5   :   00026753;
+	6   :   00034CB0;
+	7   :   00047865;
+	8   :   0005FA2C;
+	9   :   0007E343;
+	10  :   000A45DB;
+	11  :   000D3451;
+	12  :   0010C027;
+	13  :   0014F8B6;
+	14  :   0019E9B6;
+	15  :   001F99A7;
+	16  :   00260837;
+	17  :   002D2CC6;
+	18  :   0034F53C;
+	19  :   003D4545;
+	20  :   0045F62B;
+	21  :   004ED765;
+	22  :   0057AFE5;
+	23  :   0060402F;
+	24  :   0068451A;
+	25  :   006F7B27;
+	26  :   0075A21B;
+	27  :   007A80B2;
+	28  :   007DE813;
+	29  :   007FB6BA;
+	30  :   007FDA9B;
+	31  :   007E524E;
+	32  :   007B2D25;
+	33  :   00768A31;
+	34  :   00709641;
+	35  :   00698917;
+	36  :   0061A205;
+	37  :   00592441;
+	38  :   0050533F;
+	39  :   00476F4F;
+	40  :   003EB2BA;
+	41  :   00364F94;
+	42  :   002E6E42;
+	43  :   00272CD7;
+	44  :   00209F17;
+	45  :   001ACF22;
+	46  :   0015BE95;
+	47  :   001167F6;
+	48  :   000DC050;
+	49  :   000AB8C9;
+	50  :   00084023;
+	51  :   00064411;
+	52  :   0004B24A;
+	53  :   0003795F;
+	54  :   0002894D;
+	55  :   0001D3D6;
+	56  :   00014CAE;
+	57  :   0000E97B;
+	58  :   0000A1B8;
+	59  :   00006E8C;
+	[60..63]  :   00000000;
+END;
